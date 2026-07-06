@@ -1,0 +1,28 @@
+C:\Users\PC\Downloads\urbanizacion_v2\urbanizacion_v2\urbanizacion\venv\Lib\site-packages\flask_limiter\_extension.py:364: UserWarning: Using the in-memory storage for tracking rate limits as no storage was explicitly specified. This is not recommended for production use. See: https://flask-limiter.readthedocs.io#configuring-a-storage-backend for documentation about configuring the storage backend.
+  warnings.warn(
+ * Tip: There are .env files present. Install python-dotenv to use them.
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+C:\Users\PC\Downloads\urbanizacion_v2\urbanizacion_v2\urbanizacion\venv\Lib\site-packages\flask_limiter\_extension.py:364: UserWarning: Using the in-memory storage for tracking rate limits as no storage was explicitly specified. This is not recommended for production use. See: https://flask-limiter.readthedocs.io#configuring-a-storage-backend for documentation about configuring the storage backend.
+  warnings.warn(
+ * Tip: There are .env files present. Install python-dotenv to use them.
+ * Debugger is active!
+ * Debugger PIN: 334-984-655
+127.0.0.1 - - [24/Jun/2026 16:22:25] "GET /guardia/control HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jun/2026 16:22:25] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [24/Jun/2026 16:22:26] "GET /guardia/control HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jun/2026 16:22:26] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [24/Jun/2026 16:23:17] "GET /guardia/residentes HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jun/2026 16:23:17] "GET /static/css/main.css HTTP/1.1" 304 -
+C:\Users\PC\Downloads\urbanizacion_v2\urbanizacion_v2\urbanizacion\venv\Lib\site-packages\insightface\utils\face_align.py:23: FutureWarning: `estimate` is deprecated since version 0.26 and will be removed in version 2.2. Please use `SimilarityTransform.from_estimate` class constructor instead.
+  tform.estimate(lmk, dst)
+127.0.0.1 - - [24/Jun/2026 16:23:18] "POST /guardia/control/rostro HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jun/2026 16:23:18] "GET /guardia/control HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jun/2026 16:23:18] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [24/Jun/2026 16:23:19] "POST /guardia/control/rostro HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jun/2026 16:23:19] "POST /guardia/control/rostro HTTP/1.1" 200 -
+127.0.0.1 - - [24/Jun/2026 16:23:21] "POST /guardia/control/rostro HTTP/1.1" 200 -
